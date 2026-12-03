@@ -253,6 +253,25 @@
     }
 
 
+    /* PROJETOS DE EXTENSÃO EM TRÊS COLUNAS */
+
+    .extension-cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    @media (max-width: 1000px) {
+      .extension-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .extension-cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
     /* RESPONSIVIDADE */
 
     @media (max-width: 900px) {
@@ -352,7 +371,6 @@
       <a href="#sobre">Sobre</a>
       <a href="#pesquisa">Pesquisa</a>
       <a href="#ensino">Ensino</a>
-      <a href="#entidade-extensao">Entidade de Extensão</a>
       <a href="#extensao">Extensão</a>
       <a href="#eventos-cursos">Eventos e cursos</a>
       <a href="#trajetoria">Trajetória</a>
@@ -850,209 +868,39 @@
 
 
     <!-- =========================================================
-         GUIA ESTATÍSTICO
-         ========================================================= -->
-
-    <section class="section extension" id="guia-estatistico">
-
-      <div class="section-label">
-        GUIA ESTATÍSTICO
-      </div>
-
-      <div class="extension-grid">
-
-        <div>
-
-          <p class="kicker">
-            MATERIAL DE CONSULTA · ESTATÍSTICA
-          </p>
-
-          <h2>
-            Guia prático de métodos estatísticos.
-          </h2>
-
-          <p class="extension-intro">
-            Consulte conceitos, pressupostos, procedimentos de análise
-            e exemplos de aplicação com códigos em R.
-          </p>
-
-        </div>
-
-        <article class="project-card">
-
-          <div
-            class="extension-logo"
-            role="img"
-            aria-label="Símbolo sigma da Estatística"
-          >
-            Σ
-          </div>
-
-          <span class="tag">
-            MATERIAL DIDÁTICO · ACESSO LIVRE
-          </span>
-
-          <h3>
-            Guia Estatístico
-          </h3>
-
-          <p>
-            Métodos estatísticos e de ciência de dados apresentados
-            com explicações, critérios de interpretação e aplicações em R.
-          </p>
-
-          <a
-            class="btn primary"
-            href="https://cassiushenrique.github.io/guiaestatistico/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Acessar Guia Estatístico ↗
-          </a>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- =========================================================
-         04 · ENTIDADE DE EXTENSÃO — INTEGRA
-         ========================================================= -->
-
-    <section
-      class="section extension"
-      id="entidade-extensao"
-    >
-
-      <div class="section-label">
-        04 · ENTIDADE DE EXTENSÃO
-      </div>
-
-
-      <div class="extension-grid integra-extension">
-
-        <div>
-
-          <p class="kicker">
-            GRUPO DE ESTUDOS · UFLA
-          </p>
-
-          <h2>
-            INTEGRA: Grupo de Estudos
-            em Bases Matemáticas B.
-          </h2>
-
-          <p class="extension-intro">
-            O INTEGRA é um espaço de aprendizagem
-            colaborativa voltado ao aprofundamento
-            dos conhecimentos em
-            <strong>
-              Bases Matemáticas para Ciência e Tecnologia B
-            </strong>.
-            Suas atividades incluem encontros de estudo,
-            resolução de exercícios, revisão de conceitos
-            e discussão de aplicações matemáticas.
-          </p>
-
-          <p class="extension-intro">
-            <strong>Objetivos:</strong>
-            fortalecer a aprendizagem em Matemática,
-            desenvolver o raciocínio lógico e a autonomia
-            dos estudantes, incentivar a troca de
-            conhecimentos e contribuir para a formação
-            acadêmica em ciência, tecnologia e engenharia.
-          </p>
-
-          <p class="extension-intro">
-            <strong>Público-alvo:</strong>
-            estudantes da Universidade Federal de Lavras
-            interessados em aprofundar seus conhecimentos
-            matemáticos, inclusive aqueles que não estejam
-            atualmente matriculados na disciplina
-            de Bases Matemáticas B.
-          </p>
-
-        </div>
-
-
-        <article class="project-card">
-
-          <div
-            class="extension-logo"
-            role="img"
-            aria-label="Símbolo do INTEGRA: integral tripla"
-          >
-            ∭
-          </div>
-
-          <span class="tag">
-            INTEGRA · UFLA
-          </span>
-
-          <h3>
-            Estude, compartilhe e
-            aprofunde seus conhecimentos.
-          </h3>
-
-          <p>
-            No site oficial do INTEGRA, você encontra
-            o formulário de inscrição, as datas
-            e os horários dos encontros, os avisos
-            e comunicados, além do link de acesso
-            ao grupo de WhatsApp.
-          </p>
-
-          <a
-            class="btn primary"
-            href="https://cassiushenrique.github.io/integraUFLA/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Acessar site do INTEGRA ↗
-          </a>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-
-    <!-- =========================================================
-         05 · EXTENSÃO — CLUBE DE EXATAS
+         04 · EXTENSÃO
          ========================================================= -->
 
     <section class="section extension" id="extensao">
 
       <div class="section-label">
-        05 · EXTENSÃO
+        04 · EXTENSÃO
       </div>
 
 
-      <div class="extension-grid clube-extension">
+      <div class="events-intro">
 
-        <div>
+        <p class="kicker">
+          UNIVERSIDADE & COMUNIDADE
+        </p>
 
-          <p class="kicker">
-            UNIVERSIDADE & COMUNIDADE
-          </p>
+        <h2>
+          Conhecimento que ultrapassa
+          os limites da sala de aula.
+        </h2>
 
-          <h2>
-            Conhecimento que ultrapassa
-            os limites da sala de aula.
-          </h2>
+        <p class="extension-intro">
+          Projetos de extensão aproximam universidade
+          e sociedade por meio de formação, troca de
+          conhecimento e aplicação prática.
+        </p>
 
-          <p class="extension-intro">
-            Projetos de extensão aproximam universidade
-            e sociedade por meio de formação, troca de
-            conhecimento e aplicação prática.
-          </p>
+      </div>
 
-        </div>
 
+      <div class="event-cards extension-cards">
+
+        <!-- CLUBE DE EXATAS · ENEM -->
 
         <article class="project-card">
 
@@ -1065,7 +913,7 @@
           </div>
 
           <span class="tag">
-            PROJETO DE EXTENSÃO · UFLA
+            PROJETO DE EXTENSÃO · ENEM
           </span>
 
           <h3>
@@ -1085,6 +933,82 @@
             rel="noopener noreferrer"
           >
             Conhecer o projeto ↗
+          </a>
+
+        </article>
+
+
+        <!-- CLUBE DE EXATAS · OBMEP -->
+
+        <article class="project-card">
+
+          <div
+            class="extension-logo"
+            role="img"
+            aria-label="Símbolo do Clube de Exatas OBMEP: pi"
+          >
+            π
+          </div>
+
+          <span class="tag">
+            PROJETO DE EXTENSÃO · OBMEP
+          </span>
+
+          <h3>
+            Clube de Exatas: Preparação para a OBMEP
+          </h3>
+
+          <p>
+            Resolução de problemas e Matemática olímpica
+            para estudantes do 6º ano ao Ensino Médio de
+            escolas estaduais de São Sebastião do Paraíso.
+          </p>
+
+          <a
+            class="btn primary"
+            href="https://cassiushenrique.github.io/clube-obmep/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Conhecer o projeto ↗
+          </a>
+
+        </article>
+
+
+        <!-- GUIA ESTATÍSTICO -->
+
+        <article class="project-card">
+
+          <div
+            class="extension-logo"
+            role="img"
+            aria-label="Símbolo do Guia Estatístico: sigma minúsculo"
+          >
+            σ
+          </div>
+
+          <span class="tag">
+            MATERIAL ABERTO · ESTATÍSTICA
+          </span>
+
+          <h3>
+            Guia Estatístico
+          </h3>
+
+          <p>
+            Métodos estatísticos e de ciência de dados
+            explicados com critérios de interpretação
+            e aplicações em R, com acesso livre.
+          </p>
+
+          <a
+            class="btn primary"
+            href="https://cassiushenrique.github.io/guiaestatistico/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Acessar Guia Estatístico ↗
           </a>
 
         </article>
@@ -1116,13 +1040,13 @@
 
     
     <!-- =========================================================
-         06 · EVENTOS E CURSOS
+         05 · EVENTOS E CURSOS
          ========================================================= -->
 
     <section class="section extension events-section" id="eventos-cursos">
 
       <div class="section-label">
-        06 · EVENTOS E CURSOS
+        05 · EVENTOS E CURSOS
       </div>
 
       <div class="events-intro">
@@ -1231,7 +1155,7 @@
 
 
     <!-- =========================================================
-         07 · TRAJETÓRIA
+         06 · TRAJETÓRIA
          ========================================================= -->
 
     <section
@@ -1384,7 +1308,7 @@
 
 
     <!-- =========================================================
-         08 · ENDEREÇO PROFISSIONAL
+         07 · ENDEREÇO PROFISSIONAL
          ========================================================= -->
 
     <section class="section" id="endereco">
